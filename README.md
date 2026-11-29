@@ -1,21 +1,68 @@
-![logo](AnkushTechDev-github-header-image.png)
+# Hey, I'm Ankush Jain 👋
 
-### Who am i?
-- 👨‍💻 A seasoned **Tech Lead** with 8+ years of full-stack wizardry — guiding teams, shipping scalable apps, and making clean architecture.
-- 🔭 Just your average **Senior Software Sorcerer** conjuring code spells in the depths of the digital realm.
-- 🌱 In a torrid love affair with **Programming**, I flirt shamelessly with every new tech that catches my eye.
-- 🌌 Currently navigating the mystical forests of **AI**, where I wrestle with neural networks and dance with data dragons.
+### Senior Software Engineer | Technical Lead | Full Stack Developer | AI Enthusiast
 
+Building scalable systems, architecting reliable solutions, and turning complex business problems into elegant software.
 
-### Technologies I'm Comfortable With
-- **Backend:** Node.js, NestJs, ExpressJs, Loopback, PHP, Laravel, Codeigniter, Python, Django, Flask
-- **Frontend:** ReactJS, AngularJs, Angular 2+
-- **Mobile:** Ionic 5, React-Native
-- **Databases:** MongoDB, Redis, MySQL, Firebase DB
-- **Cloud Platforms:** GCP, AWS, Linux Server, Firebase
-- **Tools and Services:** Docker, Kafka, OpenLens, New Relic, Mixpanel, GitHub, Trello, Jira
-- **Other:** JavaFX, Electron
+## 👨‍💻 About Me
 
-### Fun Facts
-- I learn faster than a speeding bullet; adapting is my superpower in the chaos of IT.
-- I believe in the trial and error method for learning - it's like throwing spaghetti at the wall and seeing what sticks. Hey, innovation thrives in chaos, right?
+- 🚀 9+ years of professional software engineering experience.
+- 🏗️ Experienced in designing scalable, distributed and event-driven systems.
+- 👥 Technical leadership, engineering mentorship and code quality.
+- ⚡ Backend-focused full-stack engineer with a passion for performance and clean architecture.
+- 🤖 Currently exploring Generative AI, LLMs, RAG and intelligent automation.
+- 🌍 Passionate about building technology that solves real-world problems.
+- 📚 Continuous learner who believes great engineers never stop evolving.
+
+## 🛠️ Technical Expertise
+
+### Backend Engineering
+Node.js · TypeScript · JavaScript · NestJS · Express.js · LoopBack · Python · Django · Flask · PHP · Laravel
+
+### Frontend Engineering
+React.js · Next.js · Angular · HTML5 · CSS3
+
+### Databases & Caching
+PostgreSQL · MongoDB · MySQL · Redis · Firebase
+
+### Architecture & System Design
+Microservices · Distributed Systems · Event-Driven Architecture · REST APIs · GraphQL · Kafka · API Security · Design Patterns
+
+### Cloud & DevOps
+AWS · Google Cloud · Docker · Linux · CI/CD · GitHub
+
+### AI & Emerging Technologies
+Generative AI · Large Language Models · RAG · AI Integration · Intelligent Automation
+
+### Mobile & Desktop
+React Native · Ionic · Electron · JavaFX
+
+### Engineering Tools
+Git · Jira · OpenLens · New Relic · Mixpanel
+
+## 🎯 Current Focus
+
+- Designing high-performance backend architectures.
+- Building scalable and reliable microservices.
+- Integrating AI capabilities into modern applications.
+- Exploring AI agents and intelligent automation.
+- Improving system performance and developer productivity.
+
+## 💡 Engineering Philosophy
+
+- Simplicity over unnecessary complexity.
+- Scalability by design, not as an afterthought.
+- Clean, maintainable and testable code.
+- Continuous learning and continuous improvement.
+- Build solutions that create meaningful business impact.
+
+## 🤝 Let's Connect
+
+Always open to meaningful conversations about software 
+engineering, system design, technical leadership, 
+artificial intelligence and innovative products.
+
+---
+
+> Technology evolves. Curiosity, fundamentals and 
+> the ability to solve problems remain timeless.
